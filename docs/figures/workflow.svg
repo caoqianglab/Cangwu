@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="863" viewBox="0 0 1160 863" role="img" aria-labelledby="title desc">
+<title id="title">From reported summaries to five matched outcomes</title>
+<desc id="desc">Match one study, cohort, contrast and day. In synthetic study SIM-16, all five selected outcomes are available on day 28. The table shows standardized mean differences by day, with separate 95% confidence intervals for day 28. The first adaptive measurement is on day 28.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" font-family="Times New Roman">
+<text x="25" y="45" text-anchor="start" font-size="36" font-weight="bold" font-style="italic" fill="black" stroke="none">a</text>
+<text x="66" y="45" text-anchor="start" font-size="31" font-weight="bold" fill="black" stroke="none">Matching outcomes within a comparison</text>
+<path d="M25 61H1135" stroke-width="1.7" fill="none"/>
+<rect x="25" y="86" width="330" height="145" rx="5" stroke-width="2" fill="white"/>
+<g transform="translate(70 122) scale(0.81)">
+<rect x="-18" y="-27" width="40" height="46" rx="2" stroke-width="2" fill="white"/>
+<rect x="-24" y="-20" width="40" height="47" rx="2" stroke-width="2" fill="white"/>
+<path d="M-17-12H6M-17-5H-3" stroke-width="2.2" fill="none"/>
+<rect x="-17" y="2" width="26" height="18" rx="0" stroke-width="1.5" fill="white"/>
+<path d="M-17 8H9M-17 14H9M-8 2V20M1 2V20" stroke-width="1.5" fill="none"/>
+</g>
+<text x="106" y="130" text-anchor="start" font-size="26" font-weight="bold" fill="black" stroke="none">Import summaries</text>
+<path d="M43 154H337" stroke-width="1.1" fill="none"/>
+<text x="190" y="184" text-anchor="middle" font-size="22" fill="black" stroke="none">Independent arms or</text>
+<text x="190" y="212" text-anchor="middle" font-size="22" fill="black" stroke="none">complete pairs in CSV or TSV</text>
+<rect x="415" y="86" width="330" height="145" rx="5" stroke-width="2" fill="white"/>
+<g transform="translate(460 122) scale(0.81)">
+<g transform="scale(1)">
+<path d="M-4-11L6-21A11 11 0 0 1 22-5L10 7Q3 13-4 7" stroke-width="3.3" fill="none"/>
+<path d="M-19-7L-25-9M-14-14L-19-20M-7-19L-8-25" stroke-width="2.3" fill="none"/>
+</g>
+<g transform="scale(-1)">
+<path d="M-4-11L6-21A11 11 0 0 1 22-5L10 7Q3 13-4 7" stroke-width="3.3" fill="none"/>
+<path d="M-19-7L-25-9M-14-14L-19-20M-7-19L-8-25" stroke-width="2.3" fill="none"/>
+</g>
+<path d="M-10 10L10-10" stroke-width="3.5" fill="none"/>
+</g>
+<text x="496" y="130" text-anchor="start" font-size="26" font-weight="bold" fill="black" stroke="none">Match records</text>
+<path d="M433 154H727" stroke-width="1.1" fill="none"/>
+<text x="580" y="184" text-anchor="middle" font-size="22" fill="black" stroke="none">Same study, cohort,</text>
+<text x="580" y="212" text-anchor="middle" font-size="22" fill="black" stroke="none">contrast and day</text>
+<rect x="805" y="86" width="330" height="145" rx="5" stroke-width="2" fill="white"/>
+<g transform="translate(850 122) scale(0.81)">
+<rect x="-24" y="-24" width="12" height="12" rx="1" stroke-width="2" fill="white"/>
+<path d="M-3 -18H16" stroke-width="2.3" fill="none"/>
+<rect x="-24" y="-6" width="12" height="12" rx="1" stroke-width="2" fill="white"/>
+<path d="M-3 0H24" stroke-width="2.3" fill="none"/>
+<rect x="-24" y="12" width="12" height="12" rx="1" stroke-width="2" fill="white"/>
+<path d="M-3 18H16" stroke-width="2.3" fill="none"/>
+<path d="M-22-1L-17 4L-7-8" stroke-width="2.8" fill="none"/>
+</g>
+<text x="886" y="130" text-anchor="start" font-size="26" font-weight="bold" fill="black" stroke="none">Choose endpoints</text>
+<path d="M823 154H1117" stroke-width="1.1" fill="none"/>
+<text x="970" y="184" text-anchor="middle" font-size="22" fill="black" stroke="none">One per axis, defined by</text>
+<text x="970" y="212" text-anchor="middle" font-size="22" fill="black" stroke="none">name, type and direction</text>
+<path d="M355 158H403" stroke-width="2.2" fill="none"/>
+<path d="M400 152l12 6-12 6Z" stroke-width="1" fill="black"/>
+<path d="M745 158H793" stroke-width="2.2" fill="none"/>
+<path d="M790 152l12 6-12 6Z" stroke-width="1" fill="black"/>
+<text x="25" y="282" text-anchor="start" font-size="36" font-weight="bold" font-style="italic" fill="black" stroke="none">b</text>
+<text x="66" y="282" text-anchor="start" font-size="31" font-weight="bold" fill="black" stroke="none">Three outcomes and two immune tracks</text>
+<text x="1134" y="282" text-anchor="end" font-size="23" font-style="italic" fill="black" stroke="none">Synthetic example</text>
+<path d="M25 298H1135" stroke-width="1.7" fill="none"/>
+<text x="25" y="335" text-anchor="start" font-size="23" font-style="italic" fill="black" stroke="none">SIM-16   ·   MM-D   ·   Simulated D vs reference</text>
+<text x="1134" y="335" text-anchor="end" font-size="22" fill="black" stroke="none">Positive values favor arm 1.</text>
+<path d="M25 352H1135" stroke-width="1.1" fill="none"/>
+<text x="100" y="392" text-anchor="start" font-size="23" font-weight="bold" fill="black" stroke="none">Measure</text>
+<text x="368" y="392" text-anchor="middle" font-size="22" fill="black" stroke="none">Day 7</text>
+<text x="466" y="392" text-anchor="middle" font-size="22" font-weight="bold" fill="black" stroke="none">Day 28</text>
+<text x="564" y="392" text-anchor="middle" font-size="22" fill="black" stroke="none">Day 84</text>
+<text x="790" y="392" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">Day 28, Hedges’ g</text>
+<text x="1065" y="392" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">95% CI</text>
+<path d="M25 408H1135" stroke-width="1.4" fill="none"/>
+<path d="M630 420V675" stroke-width="1.05" fill="none" stroke-dasharray="2 6"/>
+<path d="M630 675v6" stroke-width="1.5" fill="none"/>
+<text x="630" y="704" text-anchor="middle" font-size="20" fill="black" stroke="none">−0.5</text>
+<path d="M710 420V675" stroke-width="1.8" fill="none"/>
+<path d="M710 675v6" stroke-width="1.5" fill="none"/>
+<text x="710" y="704" text-anchor="middle" font-size="20" fill="black" stroke="none">0</text>
+<path d="M790 420V675" stroke-width="1.05" fill="none" stroke-dasharray="2 6"/>
+<path d="M790 675v6" stroke-width="1.5" fill="none"/>
+<text x="790" y="704" text-anchor="middle" font-size="20" fill="black" stroke="none">0.5</text>
+<path d="M870 420V675" stroke-width="1.05" fill="none" stroke-dasharray="2 6"/>
+<path d="M870 675v6" stroke-width="1.5" fill="none"/>
+<text x="870" y="704" text-anchor="middle" font-size="20" fill="black" stroke="none">1</text>
+<path d="M950 420V675" stroke-width="1.05" fill="none" stroke-dasharray="2 6"/>
+<path d="M950 675v6" stroke-width="1.5" fill="none"/>
+<text x="950" y="704" text-anchor="middle" font-size="20" fill="black" stroke="none">1.5</text>
+<path d="M630 675H950" stroke-width="1.5" fill="none"/>
+<g transform="translate(57 437) scale(0.77)">
+<path d="M0-24Q12-17 21-17C22 7 13 17 0 24C-13 17-22 7-21-17Q-12-17 0-24Z" stroke-width="2.4" fill="none"/>
+<circle cx="0" cy="-1" r="7" stroke-width="1.9" fill="white"/>
+<g transform="translate(0 -1) rotate(0)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(45)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(90)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(135)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(180)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(225)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(270)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="translate(0 -1) rotate(315)">
+<path d="M0-7V-11M-1.4-11H1.4" stroke-width="1.7" fill="none"/>
+</g>
+<circle cx="-2" cy="-3" r="1" stroke-width="1" fill="black"/>
+<circle cx="2" cy="1" r="1" stroke-width="1" fill="black"/>
+</g>
+<text x="99" y="445" text-anchor="start" font-size="23" fill="black" stroke="none">Host defense</text>
+<text x="368" y="445" text-anchor="middle" font-size="23" fill="black" stroke="none">0.59</text>
+<text x="466" y="445" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">0.56</text>
+<text x="564" y="445" text-anchor="middle" font-size="23" fill="black" stroke="none">0.31</text>
+<path d="M743.44 437H854.32M743.44 431v12M854.32 431v12" stroke-width="2.2" fill="none"/>
+<circle cx="798.88" cy="437" r="5.8" stroke-width="1.5" fill="black"/>
+<text x="1065" y="445" text-anchor="middle" font-size="22" fill="black" stroke="none">[0.21, 0.90]</text>
+<g transform="translate(57 488) scale(0.77)">
+<path d="M-26-11Q-20-17-13-11L-12 8Q-18 16-25 9ZM-10-11Q-4-15 3-9L3 9Q-4 14-10 9ZM6-10Q11-15 17-10L19 7Q15 14 7 10ZM20-9Q25-14 28-12M22 8Q26 13 29 9" stroke-width="2.1" fill="none"/>
+<ellipse cx="-19" cy="3" rx="3.3" ry="4.6" stroke-width="1.6"/>
+<ellipse cx="-4" cy="3" rx="3.3" ry="4.6" stroke-width="1.6"/>
+<ellipse cx="12" cy="3" rx="3.3" ry="4.6" stroke-width="1.6"/>
+<path d="M-27 16Q-17 21 0 17T28 16M-23-17L-22-21M-17-17L-16-21M-9-16L-8-20M-2-16L-1-20M6-15L7-19M13-16L14-20M20-15L21-19" stroke-width="1.8" fill="none"/>
+</g>
+<text x="99" y="496" text-anchor="start" font-size="23" fill="black" stroke="none">Injury restraint</text>
+<text x="368" y="496" text-anchor="middle" font-size="23" fill="black" stroke="none">0.36</text>
+<text x="466" y="496" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">0.23</text>
+<text x="564" y="496" text-anchor="middle" font-size="23" fill="black" stroke="none">0.69</text>
+<path d="M692.11 488H801.27M692.11 482v12M801.27 482v12" stroke-width="2.2" fill="none"/>
+<circle cx="746.69" cy="488" r="5.8" stroke-width="1.5" fill="black"/>
+<text x="1065" y="496" text-anchor="middle" font-size="22" fill="black" stroke="none">[−0.11, 0.57]</text>
+<g transform="translate(57 539) scale(0.77)">
+<path d="M-21 5C-24-7-13-20-1-22C15-25 25-14 23 1C21 14 10 23-5 22C-15 22-21 15-21 5Z" stroke-width="2.3" fill="none"/>
+<circle cx="-6" cy="5" r="11" stroke-width="2.1" fill="white"/>
+<g transform="translate(-6 5) rotate(0)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<g transform="translate(-6 5) rotate(51.42857142857143)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<g transform="translate(-6 5) rotate(102.85714285714286)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<g transform="translate(-6 5) rotate(154.28571428571428)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<g transform="translate(-6 5) rotate(205.71428571428572)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<g transform="translate(-6 5) rotate(257.14285714285717)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<g transform="translate(-6 5) rotate(308.57142857142856)">
+<path d="M0-9V-6" stroke-width="2.7" fill="none"/>
+</g>
+<path d="M-4-15Q11-20 17-8M-3-11Q9-16 14-6M7 14Q17 9 17-1M9 8Q13 5 13 1" stroke-width="1.6" fill="none"/>
+</g>
+<text x="99" y="547" text-anchor="start" font-size="23" fill="black" stroke="none">Myeloma control</text>
+<text x="368" y="547" text-anchor="middle" font-size="23" fill="black" stroke="none">0.36</text>
+<text x="466" y="547" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">0.81</text>
+<text x="564" y="547" text-anchor="middle" font-size="23" fill="black" stroke="none">0.40</text>
+<path d="M782.25 539H895.37M782.25 533v12M895.37 533v12" stroke-width="2.2" fill="none"/>
+<circle cx="838.81" cy="539" r="5.8" stroke-width="1.5" fill="black"/>
+<text x="1065" y="547" text-anchor="middle" font-size="22" fill="black" stroke="none">[0.45, 1.16]</text>
+<g transform="translate(57 599) scale(0.77)">
+<path d="M-14-15C-14-25-8-24-5-19S4-22 9-24S9-16 14-15S26-20 24-15S19-8 24-4S30 2 24 4S17 6 20 12S21 20 14 17S7 17 4 21S-1 26-4 20S-13 22-18 20S-14 13-21 11S-29 7-24 3S-20-4-25-9S-24-17-20-14S-14-10-14-15Z" stroke-width="2.2" fill="none"/>
+<path d="M-6-9C-15-6-14 10-3 13C4 16 12 11 9 6C6 2 3 7-1 1S1-12-6-9Z" stroke-width="1.9" fill="none"/>
+<circle cx="10" cy="-8" r="5" stroke-width="1.7" fill="white"/>
+<path d="M8-7L11-9" stroke-width="2" fill="none"/>
+<circle cx="-14" cy="-6" r="1.7" stroke-width="1.4" fill="white"/>
+<circle cx="-6" cy="-15" r="1.6" stroke-width="1.3" fill="white"/>
+<circle cx="16" cy="1" r="1.7" stroke-width="1.3" fill="white"/>
+</g>
+<text x="99" y="607" text-anchor="start" font-size="23" fill="black" stroke="none">Macrophage response</text>
+<text x="368" y="607" text-anchor="middle" font-size="23" fill="black" stroke="none">0.48</text>
+<text x="466" y="607" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">0.88</text>
+<text x="564" y="607" text-anchor="middle" font-size="23" fill="black" stroke="none">0.56</text>
+<path d="M793.09 599H906.97M793.09 593v12M906.97 593v12" stroke-width="2.2" fill="none"/>
+<circle cx="850.03" cy="599" r="5.8" stroke-width="1.5" fill="black"/>
+<text x="1065" y="607" text-anchor="middle" font-size="22" fill="black" stroke="none">[0.52, 1.23]</text>
+<g transform="translate(57 650) scale(0.77)">
+<circle cx="0" cy="0" r="18" stroke-width="2.2" fill="white"/>
+<circle cx="-2" cy="1" r="12.8" stroke-width="1.9" fill="white"/>
+<path d="M-10 1Q-9-5-4-7M3 9Q7 6 7 3" stroke-width="1.8" fill="none"/>
+<g transform="rotate(0)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(45)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(90)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(135)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(180)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(225)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(270)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+<g transform="rotate(315)">
+<path d="M0-18V-23L-3-26M0-23L3-26" stroke-width="1.8" fill="none"/>
+</g>
+</g>
+<text x="99" y="658" text-anchor="start" font-size="23" fill="black" stroke="none">Adaptive immunity</text>
+<text x="368" y="658" text-anchor="middle" font-size="23" fill="black" stroke="none">—</text>
+<text x="466" y="658" text-anchor="middle" font-size="23" font-weight="bold" fill="black" stroke="none">0.71</text>
+<text x="564" y="658" text-anchor="middle" font-size="23" fill="black" stroke="none">1.39</text>
+<path d="M766.9 650H879.03M766.9 644v12M879.03 644v12" stroke-width="2.2" fill="none"/>
+<circle cx="822.96" cy="650" r="5.8" stroke-width="1.5" fill="black"/>
+<text x="1065" y="658" text-anchor="middle" font-size="22" fill="black" stroke="none">[0.36, 1.06]</text>
+<path d="M25 569H611" stroke-width="1.1" fill="none"/>
+<text x="25" y="703" text-anchor="start" font-size="21" font-style="italic" fill="black" stroke="none">Values are Hedges’ g. A dash marks an unreported score.</text>
+<text x="25" y="753" text-anchor="start" font-size="36" font-weight="bold" font-style="italic" fill="black" stroke="none">c</text>
+<text x="66" y="753" text-anchor="start" font-size="31" font-weight="bold" fill="black" stroke="none">Review and export</text>
+<path d="M25 769H1135" stroke-width="1.7" fill="none"/>
+<g transform="translate(55 815) scale(0.96)">
+<rect x="-23" y="-25" width="36" height="48" rx="2" stroke-width="2" fill="white"/>
+<path d="M-16-16H6M-16-8H-2M-16 0H-8M-16 8H-9" stroke-width="1.9" fill="none"/>
+<circle cx="9" cy="6" r="14" stroke-width="2.5" fill="white"/>
+<path d="M19 17L28 26" stroke-width="4" fill="none"/>
+<path d="M2 6L7 11L16 1" stroke-width="2.5" fill="none"/>
+</g>
+<text x="97" y="808" text-anchor="start" font-size="25" font-weight="bold" fill="black" stroke="none">Source ledger</text>
+<text x="97" y="839" text-anchor="start" font-size="22" fill="black" stroke="none">Record holds and reasons.</text>
+<g transform="translate(445 815) scale(0.96)">
+<path d="M-26-22V24H27M-4-24V20" stroke-width="1.7" fill="none"/>
+<path d="M-17-17H13M-10-7H23M-20 3H8" stroke-width="1.9" fill="none"/>
+<rect x="-2.5" y="-19.5" width="5" height="5" rx="0" stroke-width="1.2" fill="black"/>
+<rect x="5.5" y="-9.5" width="5" height="5" rx="0" stroke-width="1.2" fill="black"/>
+<rect x="-11.5" y="0.5" width="5" height="5" rx="0" stroke-width="1.2" fill="black"/>
+<path d="M-12 14L2 9L16 14L2 19Z" stroke-width="1.7" fill="white"/>
+</g>
+<text x="487" y="808" text-anchor="start" font-size="25" font-weight="bold" fill="black" stroke="none">Study synthesis</text>
+<text x="487" y="839" text-anchor="start" font-size="22" fill="black" stroke="none">Pool compatible studies.</text>
+<g transform="translate(835 815) scale(0.96)">
+<path d="M-25 2V-17H-9L-4-11H22V1M-25 1V23H25V1H14L9 8H-9L-14 1Z" stroke-width="2.2" fill="none"/>
+<path d="M1-26V-1M-5-7L1-1L7-7" stroke-width="2.7" fill="none"/>
+<path d="M-5 15H5" stroke-width="2" fill="none"/>
+</g>
+<text x="877" y="808" text-anchor="start" font-size="25" font-weight="bold" fill="black" stroke="none">Local files</text>
+<text x="877" y="839" text-anchor="start" font-size="22" fill="black" stroke="none">Save JSON and export ZIP.</text>
+<path d="M357 815H390" stroke-width="2.2" fill="none"/>
+<path d="M387 809l12 6-12 6Z" stroke-width="1" fill="black"/>
+<path d="M747 815H780" stroke-width="2.2" fill="none"/>
+<path d="M777 809l12 6-12 6Z" stroke-width="1" fill="black"/>
+</g>
+</svg>

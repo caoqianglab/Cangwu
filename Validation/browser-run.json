@@ -1,0 +1,66 @@
+[
+  {
+    "channel": "chrome",
+    "version": "159.0.8154.113",
+    "stem": "GSE122160-macrophage",
+    "rows": 3,
+    "heldRows": 2,
+    "restoredRows": 3,
+    "log": [
+      "CSV import and single-endpoint estimate",
+      "Arm inspection, immune course, missing triads",
+      "Hold, inspect shift, restricted report and restoration",
+      "JSON round trip, retained-only report, restored archive and render"
+    ],
+    "errors": [],
+    "net": []
+  },
+  {
+    "channel": "chrome",
+    "version": "159.0.8154.113",
+    "stem": "MM-monocyte",
+    "rows": 1,
+    "heldRows": 0,
+    "restoredRows": 1,
+    "log": [
+      "CSV import and single-endpoint estimate",
+      "Arm inspection, immune course, missing triads",
+      "Hold, inspect shift, restricted report and restoration",
+      "JSON round trip, retained-only report, restored archive and render"
+    ],
+    "errors": [],
+    "net": []
+  },
+  {
+    "channel": "msedge",
+    "version": "159.0.4402.78",
+    "stem": "GSE122160-macrophage",
+    "rows": 3,
+    "heldRows": 2,
+    "restoredRows": 3,
+    "log": [
+      "CSV import and single-endpoint estimate",
+      "Arm inspection, immune course, missing triads",
+      "Hold, inspect shift, restricted report and restoration",
+      "JSON round trip, retained-only report, restored archive and render"
+    ],
+    "errors": [],
+    "net": []
+  },
+  {
+    "channel": "msedge",
+    "version": "159.0.4402.78",
+    "stem": "MM-monocyte",
+    "rows": 1,
+    "heldRows": 0,
+    "restoredRows": 1,
+    "log": [
+      "CSV import and single-endpoint estimate",
+      "Arm inspection, immune course, missing triads",
+      "Hold, inspect shift, restricted report and restoration",
+      "JSON round trip, retained-only report, restored archive and render"
+    ],
+    "errors": [],
+    "net": []
+  }
+]

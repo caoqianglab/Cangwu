@@ -1,0 +1,55 @@
+'use strict';
+const assert=require('node:assert/strict'),{chromium}=require('playwright'),fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url');
+process.chdir(path.join(__dirname,'..'));
+const uri=pathToFileURL(path.resolve('Cangwu.html')).href,results=[];
+async function run(channel,stem,count){
+ const errors=[],net=[],log=[];
+ const out='Validation/'+stem+'/';
+ fs.mkdirSync(out,{recursive:true});
+ const b=await chromium.launch({channel,headless:true});
+ try{
+  const p=await b.newPage({offline:true,acceptDownloads:true,viewport:{width:1500,height:1000}});
+  p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/^https?:/.test(r.url()))net.push(r.url())});
+  p.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,100))});
+  p.setDefaultTimeout(4500);
+  const q=sel=>p.locator(sel),act=(k,root='')=>q(root+' [data-act="'+k+'"]').first().click(),tab=k=>q('#dock [data-val="'+k+'"]').click();
+  const save=async(k,name)=>{let [d]=await Promise.all([p.waitForEvent('download'),act(k)]);if(name&&channel==='chrome')await d.saveAs(out+name);return fs.readFileSync(await d.path())};
+  const read=sel=>q(sel).first().innerText();
+  const header=async n=>assert.match(await read('.heading .kicker'),new RegExp('\\b'+n+' READOUT','i'));
+  const shot=async name=>{if(channel==='chrome')await p.screenshot({path:out+name+'.png'})};
+  await p.goto(uri);
+  await q('#file').setInputFiles('Validation/'+stem+'.csv');await act('confirm');await header(count);
+  assert.equal(await q('.project .tag').count(),0);
+  assert.equal(await q('.graph [data-frame]').count(),0);
+  assert.ok((await read('.graph')).includes('Individual estimates'));await shot('Readout');log.push('CSV import and single-endpoint estimate');
+  await act('inspect');const text=await read('#modal');
+  assert.ok(text.includes(count===3?'SD of differences':'Hedges’ g'));await act('close','dialog');
+  await tab('course');assert.match(await read('.course-grid'),/Day 0/);await tab('matrix');
+  assert.ok((await read('.matrix')).includes('0 / '+count));log.push('Arm inspection, immune course, missing triads');
+  await tab('pool');assert.equal(await q('[data-select=poolKey] option').count(),count);
+  assert.ok((await read('.summary')).includes(count===3?'Paired mean differences':'One independent study'));
+  await shot('Estimate');
+  if(count>1)for(const idx of [1,2,0])await q('[data-select=poolKey]').selectOption({index:idx});
+  await tab('ledger');await act('review');await q('#note').fill('Temporary exclusion for verification');await q('#hold').check();await act('decision');await header(count-1);
+  await tab('pool');assert.match(await read('main'),/Impact of review decisions/);
+  await act('export');let held=(await save('report')).toString();assert.ok(!held.includes('Temporary exclusion'));
+  await save('bundle','Held-out.zip');
+  await act('held');await act('review');await q('#hold').uncheck();await q('#note').fill(count===3?'Repeated donors verified. No infection measurement.':'Table I checked against the aggregate row. Blood monocyte assay.');
+  await act('decision');await header(count);log.push('Hold, inspect shift, restricted report and restoration');
+  await tab('pool');await q('[data-select=poolKey]').selectOption({index:0});
+  const json=await save('save','Project.json');await p.reload();
+  await q('#file').setInputFiles({name:'Project.json',mimeType:'application/json',buffer:json});await act('confirm');
+  await header(count);assert.deepEqual(JSON.parse(await save('save')),JSON.parse(json));
+  await act('export');const html=(await save('report','Report.html')).toString();
+  assert.match(html,/Retained individual estimates/);assert.ok(!html.includes('Temporary exclusion'));
+  assert.ok(!/NaN|Infinity|undefined/.test(html));
+  await save('bundle','Analysis.zip');
+  await p.setContent(html);assert.equal(await q('h1').count(),1);
+  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  log.push('JSON round trip, retained-only report, restored archive and render');
+  assert.deepEqual(net,[]);assert.deepEqual(errors,[]);
+  results.push({channel,version:b.version(),stem,rows:count,heldRows:count-1,restoredRows:count,log,errors,net});
+  console.log(channel,stem,'PASS');
+ }finally{await b.close()}
+}
+(async()=>{for(const channel of ['chrome','msedge'])for(const [stem,n] of [['GSE122160-macrophage',3],['MM-monocyte',1]])await run(channel,stem,n);fs.writeFileSync('Validation/browser-run.json',JSON.stringify(results,null,2))})().catch(e=>{console.error(e);process.exitCode=1});
