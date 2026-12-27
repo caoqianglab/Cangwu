@@ -53,3 +53,10 @@ Across the four contrasts, **43 input and output values** agreed with independen
 
 The workflow diagrams are also available as scalable vectors for close reading. [Figure 1](docs/figures/workflow.svg) · [Figure 2](docs/figures/sensitivity.svg)
 
+## License and citation
+
+Cangwu is distributed under the [MIT License](LICENSE). Commercial use, modification and redistribution are permitted. Copies or substantial portions of the software must retain the copyright and permission notices. The publications and data described in [Examples from public studies](docs/Examples.md) retain their original terms.
+
+If you use Cangwu in research, we welcome a citation to the version you used. Citation is voluntary. [Citation metadata](CITATION.cff) is available for reference managers.
+
+> caoqianglab. (2026). *Cangwu* (Version 1.1.0) [Computer software]. GitHub. https://github.com/caoqianglab/Cangwu/releases/tag/v1.1.0

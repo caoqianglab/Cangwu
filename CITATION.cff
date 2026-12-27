@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use Cangwu in your research, please cite the version you used. Citation is appreciated and is not a condition of the MIT License."
+type: software
+title: "Cangwu"
+authors:
+  - name: "caoqianglab"
+    website: "https://github.com/caoqianglab"
+version: "1.1.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/caoqianglab/Cangwu"
+url: "https://github.com/caoqianglab/Cangwu/releases/tag/v1.1.0"
+abstract: "A workbench for comparing matched outcomes in studies of macrophage immunity and host defense in multiple myeloma."
